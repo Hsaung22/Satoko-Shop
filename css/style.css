@@ -1,0 +1,432 @@
+:root {
+    --primary-color: #F472B6;        /* Soft pale pink */
+    --primary-dark: #DB2777;         /* Darker pink for hover */
+    --secondary-color: #6B7280;      /* Soft gray */
+    --background-color: #FFF5F7;     /* Very light pink background */
+    --surface-color: #FFFFFF;        /* Pure white */
+    --text-color: #111111;           /* Almost black */
+    --text-muted: #6B7280;
+    --border-color: #FCE7F3;
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+.text-primary {
+    color: var(--primary-color) !important;
+}
+
+.text-secondary {
+    color: var(--secondary-color) !important;
+}
+
+.bg-primary {
+    background-color: var(--primary-color) !important;
+}
+
+.bg-secondary {
+    background-color: var(--secondary-color) !important;
+}
+
+.btn-primary {
+    background-color: var(--primary-color) !important;
+    border-color: var(--primary-color) !important;
+    color: #fff !important;
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-dark) !important;
+    border-color: var(--primary-dark) !important;
+}
+
+.btn-outline-primary {
+    color: var(--primary-color) !important;
+    border-color: var(--primary-color) !important;
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--primary-color) !important;
+    color: #fff !important;
+}
+
+.badge.bg-primary {
+    background-color: var(--primary-color) !important;
+}
+
+.bg_secondary {
+    background-color: var(--secondary-color);
+}
+
+.user-icon-link {
+    color: var(--text-color);
+}
+
+.user-icon-link:hover {
+    color: var(--primary-color);
+}
+
+.custom-navbar {
+    background-color: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border-color);
+    padding: 0.85rem 0;
+    transition: all 0.3s ease;
+}
+
+.navbar-brand {
+    color: var(--text-color) !important;
+    letter-spacing: 0.5px;
+    font-weight: 700;
+}
+
+.brand-accent {
+    color: var(--primary-color);
+}
+
+/* nav links */
+.nav-link {
+    color: #4B5563 !important;
+    font-weight: 500;
+    margin: 0 12px;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: var(--primary-color) !important;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: var(--primary-color);
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 100%;
+}
+
+.btn-primary-custom {
+    background-color: var(--primary-color);
+    color: white;
+    border-radius: 10px;
+    font-weight: 600;
+    border: none;
+    transition: all 0.25s ease;
+    letter-spacing: 0.3px;
+}
+
+.btn-primary-custom:hover {
+    background-color: var(--primary-dark);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(244, 114, 182, 0.35);
+}
+
+.hero-section .swiper {
+    width: 100%;
+    height: 85vh;
+    min-height: 520px;
+}
+
+.hero-overlay {
+    /* background: linear-gradient(135deg, rgba(17, 17, 17, 0.75) 0%, rgba(190, 24, 93, 0.45) 100%); */
+    height: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.swiper-button-next,
+.swiper-button-prev {
+    color: #fff !important;
+}
+
+.swiper-pagination-bullet-active {
+    background: var(--primary-color) !important;
+}
+
+.service-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid var(--border-color);
+    background: #fff;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(244, 114, 182, 0.12);
+}
+
+.gallery-item {
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.gallery-item img {
+    transition: transform 0.5s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+.form-control:focus {
+    background-color: #fff;
+    color: var(--text-color);
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 4px rgba(244, 114, 182, 0.15);
+}
+
+/* Product Card Styling */
+.product-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 16px !important;
+    border: 1px solid var(--border-color) !important;
+    background: #fff;
+}
+
+.product-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(244, 114, 182, 0.15) !important;
+}
+
+.product-actions {
+    position: absolute;
+    top: 12px;
+    right: -50px;
+    transition: right 0.3s ease;
+    z-index: 2;
+}
+
+.product-card:hover .product-actions {
+    right: 12px;
+}
+
+.btn-white {
+    background: white;
+    border: none;
+    border-radius: 10px;
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-color);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.btn-white:hover {
+    background: var(--primary-color);
+    color: white;
+}
+
+/* Pagination Styling */
+.page-link {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--secondary-color);
+    background-color: white;
+    border: 1px solid var(--border-color);
+    border-radius: 10px !important;
+    margin: 0 3px;
+}
+
+.page-item.active .page-link {
+    background-color: var(--primary-color) !important;
+    border-color: var(--primary-color) !important;
+    color: white !important;
+}
+
+.page-link:hover {
+    color: var(--primary-color);
+    background-color: #FFF0F5;
+}
+
+/* CRUD Table Styling */
+.table thead th {
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    border-bottom: 1px solid var(--border-color);
+    color: var(--secondary-color);
+}
+
+.table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.table tbody tr:hover {
+    background-color: #FFF5F7;
+}
+
+.btn-light {
+    background-color: #FFF0F5;
+    border: none;
+}
+
+.btn-light:hover {
+    background-color: #FCE7F3;
+}
+
+/* Modal & Form */
+.form-control, .form-select {
+    padding: 0.65rem 1rem;
+    border: 1px solid var(--border-color);
+    background-color: #FFFAFB;
+    border-radius: 10px;
+}
+
+.form-control:focus, .form-select:focus {
+    background-color: #fff;
+    box-shadow: 0 0 0 4px rgba(244, 114, 182, 0.15);
+    border-color: var(--primary-color);
+}
+
+.bg-primary-soft img {
+    transition: transform 0.5s ease;
+}
+
+.bg-primary-soft:hover img {
+    transform: rotate(0deg) scale(1.02);
+}
+
+/* Footer */
+footer {
+    background-color: #111111 !important;
+}
+
+footer .text-primary {
+    color: var(--primary-color) !important;
+}
+
+/* Auth cards */
+.auth-card {
+    border-radius: 1.25rem;
+}
+
+.custom-dropdown {
+    border-radius: 12px;
+    min-width: 180px;
+    border: 1px solid var(--border-color) !important;
+}
+
+.navbar-toggler {
+    border: none;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+/* Soft pink backgrounds */
+.bg-light {
+    background-color: #FFF5F7 !important;
+}
+
+.card {
+    border-color: var(--border-color);
+}
+
+/* Remove unwanted horizontal scrollbar */
+html, body {
+    overflow-x: hidden;
+    width: 100%;
+    max-width: 100%;
+}
+
+/* Prevent elements from extending beyond the screen */
+* {
+    box-sizing: border-box;
+}
+
+.product-card .card-img-top {
+    width: 100%;
+    height: 300px;
+    object-fit: contain;
+    background-color: #f8f9fa;
+    
+}
+
+/* Contact Form - Pink Glow Border */
+.col-lg-7 form {
+    background: #fff;
+    padding: 35px;
+    border: 1.5px solid #ff8acb;
+    border-radius: 25px;
+
+    /* Pink Glow Effect */
+    box-shadow:
+        0 0 10px rgba(255, 105, 180, 0.35),
+        0 0 25px rgba(255, 105, 180, 0.25),
+        inset 0 0 8px rgba(255, 182, 193, 0.12);
+
+    transition: all 0.3s ease;
+}
+
+/* Stronger Glow on Hover */
+.col-lg-7 form:hover {
+    box-shadow:
+        0 0 15px rgba(255, 105, 180, 0.5),
+        0 0 35px rgba(255, 105, 180, 0.35);
+    border-color: #ff69b4;
+}
+
+/* Input & Textarea */
+.col-lg-7 .form-control {
+    border: 1px solid #f3b6d5;
+    border-radius: 12px;
+    padding: 12px 15px;
+    background: #fffafd;
+    transition: all 0.3s ease;
+}
+
+/* Input Focus Glow */
+.col-lg-7 .form-control:focus {
+    border-color: #ff69b4;
+    box-shadow: 0 0 10px rgba(255, 105, 180, 0.4);
+    background: #fff;
+    outline: none;
+}
+
+/* Form Labels */
+.col-lg-7 .form-label {
+    font-weight: 600;
+    color: #444;
+    margin-bottom: 8px;
+}
+
+/* Send Message Button */
+.col-lg-7 .btn-primary-custom {
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.col-lg-7 .btn-primary-custom:hover {
+    box-shadow: 0 0 15px rgba(255, 105, 180, 0.6);
+    transform: translateY(-2px);
+}
+
+.filter-section a.text-primary {
+    position: relative;
+}
+.filter-section a.text-primary::before {
+    content: '';
+    position: absolute;
+    left: -12px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 4px;
+    height: 16px;
+    background: var(--primary-color);
+    border-radius: 4px;
+}
